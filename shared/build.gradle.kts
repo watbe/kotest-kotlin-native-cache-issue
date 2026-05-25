@@ -11,13 +11,13 @@ plugins {
 
 kotlin {
     iosSimulatorArm64 {
-//        binaries.configureEach {
-//            // Disable compilation cache for this binary
-//            disableNativeCache(
-//                version = DisableCacheInKotlinVersion.`2_4_0`,
-//                reason = "Cache bug",
-//            )
-//        }
+        binaries.configureEach {
+            // Disable compilation cache for this binary
+            disableNativeCache(
+                version = DisableCacheInKotlinVersion.`2_4_0`,
+                reason = "Cache bug",
+            )
+        }
     }
 
     sourceSets {
